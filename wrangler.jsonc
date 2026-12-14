@@ -29,7 +29,13 @@
 	"observability": {
 		"enabled": true
 	},
-	"upload_source_maps": true
+	"upload_source_maps": true,
+  "vars": {
+		"PORTAL_FEEDBACK_API_ORIGIN": "https://www.mechamwebdevelopment.com",
+		"PORTAL_FEEDBACK_SITE_URL": "https://3to14.brycejmecham.workers.dev/",
+		"PORTAL_FEEDBACK_WEBSITE_ID": "68655937-b60a-4290-bed0-96aee0361503"
+	},
+
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement

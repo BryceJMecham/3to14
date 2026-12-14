@@ -13,6 +13,8 @@ import {
 	skipRound,
 	soloRunScore,
 } from "../og_static_files/gameRules.js";
+import { handlePortalFeedbackProxy } from './worker-proxy.js';
+
 
 const ROOM_CODE_CHARACTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 const ROOM_CODE_LENGTH = 8;
@@ -102,6 +104,11 @@ async function routeRoom(request, env, code, action){
 
 export default {
 	async fetch(request, env){
+	
+		// portal-feedback handler
+		const feedbackResponse = await handlePortalFeedbackProxy(request, env);
+   		if (feedbackResponse) return feedbackResponse;
+
 		const url = new URL(request.url);
 		if(url.pathname === "/api/rooms" && request.method === "POST"){
 			const body = await readJson(request);

@@ -1,0 +1,51 @@
+<link rel="stylesheet" data-portal-feedback-style />
+<div class="dock" aria-label="Website feedback tools">
+  <section class="side" aria-label="Website comments">
+    <div class="side-head">
+      <strong class="list-title">Feedback</strong>
+      <button class="close-list" type="button" aria-label="Close feedback list">×</button>
+    </div>
+    <div class="filters">
+      <select aria-label="Filter feedback">
+        <option value="all">All feedback</option>
+        <option value="comment">Comments</option>
+        <option value="recommendation">Recommendations</option>
+      </select>
+    </div>
+    <div class="list"></div>
+  </section>
+  <section class="composer" aria-label="New feedback">
+    <h2 class="composer-title">Add feedback</h2>
+    <input
+      class="title-input"
+      maxlength="150"
+      placeholder="Short title"
+      aria-label="Feedback title"
+    />
+    <textarea
+      class="body-input"
+      maxlength="4000"
+      placeholder="Describe the feedback"
+      aria-label="Feedback details"
+    ></textarea>
+    <div class="composer-actions">
+      <button type="button" class="pin-mode">Place a pin</button>
+      <button type="button" class="area-mode">Highlight an area</button>
+      <button type="button" class="primary save" disabled>Save feedback</button>
+      <button type="button" class="cancel">Cancel</button>
+    </div>
+    <p class="error" role="status"></p>
+  </section>
+  <section class="bar">
+    <div class="drag">
+      <strong class="site-title">Website feedback</strong>
+      <button class="exit" type="button" aria-label="Exit feedback mode">Exit</button>
+    </div>
+    <div class="actions">
+      <button type="button" class="toggle-list">Feedback (0)</button>
+      <button type="button" class="new-comment">Add comment</button>
+      <button type="button" class="new-recommendation" hidden>Recommend</button>
+    </div>
+  </section>
+  <div class="selection"></div>
+</div>
